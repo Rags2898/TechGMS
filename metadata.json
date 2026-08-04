@@ -1,0 +1,6 @@
+{
+  "name": "Technology GMS LLC",
+  "description": "Professional Marketplace Reseller & Distribution Solutions specializing in Walmart Marketplace operations and wholesale partnerships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
